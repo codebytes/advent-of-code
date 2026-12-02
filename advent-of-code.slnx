@@ -1,5 +1,5 @@
 <Solution>
-  <Folder Name="/2015/" >
+  <Folder Name="/2015/">
     <Project Path="2015/01/cs/NotQuiteLisp.csproj" />
     <Project Path="2015/02/cs/IWasToldThereWouldBeNoMath.csproj" />
     <Project Path="2015/03/cs/PerfectlySpericalHousesInAVacuum.csproj" />
@@ -21,7 +21,7 @@
     <Project Path="2015/19/cs/MedicineforRudolph.csproj" />
     <Project Path="2015/20/cs/InfiniteElvesandInfiniteHouses.csproj" />
   </Folder>
-  <Folder Name="/2022/" >
+  <Folder Name="/2022/">
     <Project Path="2022/01/cs/calorie-counting.csproj" />
     <Project Path="2022/02/cs/RockPaperScissors.csproj" />
     <Project Path="2022/03/cs/RucksackReorganization.csproj" />
@@ -37,11 +37,11 @@
     <Project Path="2022/13/cs/DistressSignal.csproj" />
     <Project Path="2022/14/cs/RegolithReservoir.csproj" />
   </Folder>
-  <Folder Name="/2023/" >
+  <Folder Name="/2023/">
     <Project Path="2023/01/cs/Trebuchet.csproj" />
     <Project Path="2023/02/cs/Cube Conundrum.csproj" />
   </Folder>
-  <Folder Name="/2024/" >
+  <Folder Name="/2024/">
     <Project Path="2024/01/cs/Historian Hysteria.csproj" />
     <Project Path="2024/02/cs/Red-Nosed Reports.csproj" />
     <Project Path="2024/03/cs/Mull It Over.csproj" />
@@ -71,5 +71,14 @@
   <Folder Name="/2025/">
     <Project Path="2025/01/cs/SecretEntrance.csproj" />
     <Project Path="2025/02/cs/GiftShop.csproj" />
+  </Folder>
+  <Folder Name="/2026/" />
+  <Folder Name="/2026/01/" />
+  <Folder Name="/2026/01/cs/">
+    <Project Path="2026/01/cs/DustyShed.csproj" />
+  </Folder>
+  <Folder Name="/2026/02/" />
+  <Folder Name="/2026/02/cs/">
+    <Project Path="2026/02/cs/FulminatingFarmland.csproj" />
   </Folder>
 </Solution>
